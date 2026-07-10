@@ -1,0 +1,41 @@
+rules_version = '2';
+
+service cloud.firestore {
+
+  match /databases/{database}/documents {
+
+    /* ==========================================
+       LEADS COLLECTION
+    ========================================== */
+
+    match /leads/{leadId} {
+
+      /*
+       Anyone can create a new registration
+      */
+      allow create: if
+        request.resource.data.name is string &&
+        request.resource.data.phone is string &&
+        request.resource.data.email is string &&
+        request.resource.data.status == "New";
+
+      /*
+       Only authenticated admins can read
+      */
+      allow read: if request.auth != null;
+
+      /*
+       Only authenticated admins can update
+      */
+      allow update: if request.auth != null;
+
+      /*
+       Only authenticated admins can delete
+      */
+      allow delete: if request.auth != null;
+
+    }
+
+  }
+
+}

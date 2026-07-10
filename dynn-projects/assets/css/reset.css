@@ -1,0 +1,549 @@
+/* ==========================================================
+   DYNN PROJECTS
+   reset.css
+   Modern CSS Reset + Base Utilities
+========================================================== */
+
+/* ===============================
+   UNIVERSAL RESET
+================================ */
+
+*,
+*::before,
+*::after{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* ===============================
+   HTML
+================================ */
+
+html{
+
+    scroll-behavior:smooth;
+
+    -webkit-text-size-adjust:100%;
+
+    text-rendering:optimizeLegibility;
+
+}
+
+/* ===============================
+   BODY
+================================ */
+
+body{
+
+    min-height:100vh;
+
+    overflow-x:hidden;
+
+    background:var(--bg);
+
+    color:var(--text);
+
+    font-family:var(--font-body);
+
+    line-height:1.6;
+
+    -webkit-font-smoothing:antialiased;
+
+    -moz-osx-font-smoothing:grayscale;
+
+}
+
+/* ===============================
+   IMAGES
+================================ */
+
+img,
+picture{
+
+    display:block;
+
+    max-width:100%;
+
+}
+
+svg{
+
+    display:block;
+
+}
+
+/* ===============================
+   MEDIA
+================================ */
+
+video,
+canvas{
+
+    display:block;
+
+    max-width:100%;
+
+}
+
+/* ===============================
+   LINKS
+================================ */
+
+a{
+
+    text-decoration:none;
+
+    color:inherit;
+
+}
+
+/* ===============================
+   LISTS
+================================ */
+
+ul,
+ol{
+
+    list-style:none;
+
+}
+
+/* ===============================
+   BUTTONS
+================================ */
+
+button{
+
+    border:none;
+
+    outline:none;
+
+    cursor:pointer;
+
+    background:none;
+
+    color:inherit;
+
+    font:inherit;
+
+}
+
+/* ===============================
+   INPUTS
+================================ */
+
+input,
+textarea,
+select{
+
+    width:100%;
+
+    font:inherit;
+
+    border:none;
+
+    outline:none;
+
+    background:none;
+
+    color:inherit;
+
+}
+
+textarea{
+
+    resize:vertical;
+
+}
+
+input::-webkit-input-placeholder,
+textarea::-webkit-input-placeholder{
+
+    color:var(--text-muted);
+
+}
+
+input::placeholder,
+textarea::placeholder{
+
+    color:var(--text-muted);
+
+}
+
+/* ===============================
+   TABLES
+================================ */
+
+table{
+
+    border-collapse:collapse;
+
+    border-spacing:0;
+
+}
+
+/* ===============================
+   HEADINGS
+================================ */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6{
+
+    font-family:var(--font-heading);
+
+    font-weight:700;
+
+    line-height:1.2;
+
+}
+
+p{
+
+    color:var(--text-light);
+
+}
+
+/* ===============================
+   FORM ELEMENTS
+================================ */
+
+label{
+
+    display:block;
+
+    margin-bottom:.45rem;
+
+    font-weight:600;
+
+}
+
+/* ===============================
+   ACCESSIBILITY
+================================ */
+
+:focus-visible{
+
+    outline:2px solid var(--primary);
+
+    outline-offset:4px;
+
+}
+
+/* ===============================
+   SELECTION
+================================ */
+
+::selection{
+
+    background:var(--primary);
+
+    color:#000;
+
+}
+
+/* ===============================
+   CONTAINER
+================================ */
+
+.container{
+
+    width:min(100% - 2rem,var(--container));
+
+    margin-inline:auto;
+
+}
+
+/* ===============================
+   SECTION
+================================ */
+
+section{
+
+    position:relative;
+
+}
+
+.section-padding{
+
+    padding:100px 0;
+
+}
+
+/* ===============================
+   SECTION HEADER
+================================ */
+
+.section-header{
+
+    text-align:center;
+
+    margin-bottom:70px;
+
+}
+
+.section-header h2{
+
+    font-size:clamp(2rem,5vw,3.5rem);
+
+    margin-bottom:20px;
+
+}
+
+.section-header p{
+
+    max-width:760px;
+
+    margin:auto;
+
+    font-size:1.05rem;
+
+}
+
+/* ===============================
+   SECTION TAG
+================================ */
+
+.section-tag{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:8px;
+
+    padding:8px 18px;
+
+    margin-bottom:18px;
+
+    border-radius:999px;
+
+    background:rgba(0,229,255,.08);
+
+    border:1px solid rgba(0,229,255,.20);
+
+    color:var(--primary);
+
+    font-size:.9rem;
+
+    font-weight:600;
+
+}
+
+/* ===============================
+   GRADIENT TEXT
+================================ */
+
+.gradient-text{
+
+    background:var(--gradient-primary);
+
+    -webkit-background-clip:text;
+
+    background-clip:text;
+
+    color:transparent;
+
+}
+
+/* ===============================
+   BUTTONS
+================================ */
+
+.primary-btn{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:10px;
+
+    padding:15px 28px;
+
+    border-radius:var(--radius-full);
+
+    background:var(--gradient-primary);
+
+    color:#fff;
+
+    font-weight:600;
+
+    transition:var(--transition);
+
+    box-shadow:var(--button-glow);
+
+}
+
+.primary-btn:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:
+
+        0 15px 35px rgba(0,229,255,.35);
+
+}
+
+.secondary-btn{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:10px;
+
+    padding:15px 28px;
+
+    border-radius:999px;
+
+    border:1px solid rgba(255,255,255,.15);
+
+    color:var(--text);
+
+    transition:var(--transition);
+
+    backdrop-filter:blur(18px);
+
+}
+
+.secondary-btn:hover{
+
+    border-color:var(--primary);
+
+    color:var(--primary);
+
+}
+
+/* ===============================
+   GLASS CARD
+================================ */
+
+.glass{
+
+    background:var(--glass-bg);
+
+    border:1px solid var(--glass-border);
+
+    backdrop-filter:var(--blur);
+
+    -webkit-backdrop-filter:var(--blur);
+
+    border-radius:var(--radius-lg);
+
+}
+
+/* ===============================
+   HIDDEN
+================================ */
+
+.hidden{
+
+    display:none !important;
+
+}
+
+/* ===============================
+   FLEX HELPERS
+================================ */
+
+.flex{
+
+    display:flex;
+
+}
+
+.flex-center{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+}
+
+.flex-between{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+}
+
+/* ===============================
+   GRID
+================================ */
+
+.grid{
+
+    display:grid;
+
+}
+
+/* ===============================
+   UTILITIES
+================================ */
+
+.text-center{
+
+    text-align:center;
+
+}
+
+.w-100{
+
+    width:100%;
+
+}
+
+.mt-1{margin-top:.5rem;}
+.mt-2{margin-top:1rem;}
+.mt-3{margin-top:1.5rem;}
+.mt-4{margin-top:2rem;}
+
+.mb-1{margin-bottom:.5rem;}
+.mb-2{margin-bottom:1rem;}
+.mb-3{margin-bottom:1.5rem;}
+.mb-4{margin-bottom:2rem;}
+
+/* ===============================
+   ANIMATIONS
+================================ */
+
+.fade-in{
+
+    animation:fadeIn .8s ease forwards;
+
+}
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(30px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}

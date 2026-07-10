@@ -1,0 +1,397 @@
+/* ==========================================================
+   DYNN PROJECTS
+   pricing.css
+   Target & Pricing Banner
+========================================================== */
+
+/* ==========================================
+   PRICING SECTION
+========================================== */
+
+.pricing-banner{
+
+    position:relative;
+
+    padding:120px 0;
+
+}
+
+/* ==========================================
+   MAIN CARD
+========================================== */
+
+.pricing-card{
+
+    position:relative;
+
+    overflow:hidden;
+
+    border-radius:34px;
+
+    padding:55px;
+
+    background:
+
+        linear-gradient(
+            135deg,
+            rgba(0,229,255,.08),
+            rgba(37,99,235,.08)
+        );
+
+    border:1px solid rgba(0,229,255,.15);
+
+    backdrop-filter:blur(20px);
+
+    box-shadow:
+
+        0 30px 60px rgba(0,0,0,.35);
+
+}
+
+/* ==========================================
+   DISCOUNT BADGE
+========================================== */
+
+.discount-badge{
+
+    position:absolute;
+
+    top:30px;
+
+    right:30px;
+
+    background:linear-gradient(
+        135deg,
+        #FF6B35,
+        #F59E0B
+    );
+
+    color:#fff;
+
+    padding:12px 20px;
+
+    border-radius:999px;
+
+    font-weight:700;
+
+    box-shadow:
+
+        0 15px 30px rgba(245,158,11,.30);
+
+    animation:pulseOffer 2.5s infinite;
+
+}
+
+/* ==========================================
+   CONTENT GRID
+========================================== */
+
+.pricing-content{
+
+    display:grid;
+
+    grid-template-columns:1.5fr 1fr;
+
+    gap:50px;
+
+    align-items:center;
+
+}
+
+/* ==========================================
+   LEFT
+========================================== */
+
+.pricing-left h2{
+
+    font-size:clamp(2.2rem,4vw,3.5rem);
+
+    margin:22px 0;
+
+}
+
+.pricing-left p{
+
+    color:var(--text-light);
+
+    line-height:1.9;
+
+    margin-bottom:30px;
+
+}
+
+/* ==========================================
+   DEPARTMENT TAGS
+========================================== */
+
+.department-tags{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:14px;
+
+}
+
+.department-tags span{
+
+    padding:10px 18px;
+
+    border-radius:999px;
+
+    background:rgba(255,255,255,.06);
+
+    border:1px solid rgba(255,255,255,.10);
+
+    color:var(--text);
+
+    transition:.35s;
+
+}
+
+.department-tags span:hover{
+
+    background:var(--gradient-primary);
+
+    color:#fff;
+
+    transform:translateY(-3px);
+
+}
+
+/* ==========================================
+   OFFER CARD
+========================================== */
+
+.offer-card{
+
+    padding:35px;
+
+    border-radius:28px;
+
+    text-align:center;
+
+    background:rgba(255,255,255,.05);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    backdrop-filter:blur(20px);
+
+}
+
+.offer-card h3{
+
+    color:var(--primary);
+
+    margin-bottom:15px;
+
+}
+
+.offer-card h1{
+
+    font-size:4rem;
+
+    line-height:1;
+
+    margin:10px 0;
+
+}
+
+.offer-card h4{
+
+    margin-bottom:18px;
+
+}
+
+.offer-note{
+
+    margin:18px 0 25px;
+
+    color:var(--text-muted);
+
+}
+
+/* ==========================================
+   PROMO BOX
+========================================== */
+
+.promo-box{
+
+    display:inline-flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:14px 32px;
+
+    margin-top:10px;
+
+    border-radius:18px;
+
+    background:#081522;
+
+    border:2px dashed var(--primary);
+
+    color:var(--primary);
+
+    font-size:1.3rem;
+
+    font-weight:700;
+
+    letter-spacing:3px;
+
+}
+
+/* ==========================================
+   BOTTOM STRIP
+========================================== */
+
+.pricing-bottom{
+
+    display:grid;
+
+    grid-template-columns:repeat(6,1fr);
+
+    gap:16px;
+
+    margin-top:50px;
+
+}
+
+.pricing-bottom div{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:10px;
+
+    padding:15px;
+
+    border-radius:16px;
+
+    background:rgba(255,255,255,.04);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    transition:.35s;
+
+}
+
+.pricing-bottom div:hover{
+
+    border-color:rgba(0,229,255,.25);
+
+    transform:translateY(-4px);
+
+}
+
+.pricing-bottom i{
+
+    color:var(--success);
+
+}
+
+/* ==========================================
+   ANIMATION
+========================================== */
+
+@keyframes pulseOffer{
+
+    0%{
+
+        transform:scale(1);
+
+    }
+
+    50%{
+
+        transform:scale(1.05);
+
+    }
+
+    100%{
+
+        transform:scale(1);
+
+    }
+
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media(max-width:1100px){
+
+    .pricing-content{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .offer-card{
+
+        max-width:500px;
+
+        margin:auto;
+
+    }
+
+}
+
+@media(max-width:900px){
+
+    .pricing-bottom{
+
+        grid-template-columns:repeat(3,1fr);
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .pricing-card{
+
+        padding:35px 24px;
+
+    }
+
+    .discount-badge{
+
+        position:static;
+
+        display:inline-flex;
+
+        margin-bottom:25px;
+
+    }
+
+}
+
+@media(max-width:576px){
+
+    .pricing-bottom{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .department-tags{
+
+        justify-content:center;
+
+    }
+
+    .offer-card h1{
+
+        font-size:3rem;
+
+    }
+
+}

@@ -1,0 +1,496 @@
+/* ==========================================================
+   DYNN PROJECTS
+   navbar.css
+========================================================== */
+
+/* ===============================
+   HEADER
+================================ */
+
+#header{
+
+    position:fixed;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    z-index:var(--z-navbar);
+
+}
+
+/* ===============================
+   NAVBAR
+================================ */
+
+.navbar{
+
+    width:100%;
+
+    height:var(--navbar-height);
+
+    display:flex;
+
+    align-items:center;
+
+    transition:all .35s ease;
+
+    backdrop-filter:blur(18px);
+
+    -webkit-backdrop-filter:blur(18px);
+
+    background:rgba(2,6,23,.55);
+
+    border-bottom:1px solid rgba(255,255,255,.05);
+
+}
+
+/* Added by JS on scroll */
+
+.navbar.scrolled{
+
+    height:72px;
+
+    background:rgba(2,6,23,.88);
+
+    box-shadow:
+
+        0 15px 40px rgba(0,0,0,.35);
+
+}
+
+/* ===============================
+   CONTAINER
+================================ */
+
+.navbar .container{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+
+/* ===============================
+   LOGO
+================================ */
+
+.logo{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:14px;
+
+}
+
+.logo-img{
+
+    width:52px;
+
+    height:52px;
+
+    object-fit:contain;
+
+}
+
+.logo-text h2{
+
+    color:#fff;
+
+    font-size:1.4rem;
+
+    line-height:1;
+
+}
+
+.logo-text span{
+
+    color:var(--primary);
+
+    font-size:.82rem;
+
+    letter-spacing:3px;
+
+    font-weight:600;
+
+}
+
+/* ===============================
+   NAV LINKS
+================================ */
+
+.nav-links{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:34px;
+
+}
+
+.nav-links li{
+
+    position:relative;
+
+}
+
+.nav-links a{
+
+    color:var(--text);
+
+    font-weight:500;
+
+    transition:var(--transition);
+
+    position:relative;
+
+}
+
+/* Hover underline */
+
+.nav-links a::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    bottom:-8px;
+
+    width:0;
+
+    height:2px;
+
+    border-radius:10px;
+
+    background:var(--primary);
+
+    transition:.35s;
+
+}
+
+.nav-links a:hover{
+
+    color:var(--primary);
+
+}
+
+.nav-links a:hover::after{
+
+    width:100%;
+
+}
+
+/* ===============================
+   RIGHT SIDE
+================================ */
+
+.nav-right{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:18px;
+
+}
+
+/* ===============================
+   MENU BUTTON
+================================ */
+
+.menu-toggle{
+
+    width:48px;
+
+    height:48px;
+
+    display:none;
+
+    justify-content:center;
+
+    align-items:center;
+
+    flex-direction:column;
+
+    gap:6px;
+
+}
+
+.menu-toggle span{
+
+    width:28px;
+
+    height:3px;
+
+    border-radius:50px;
+
+    background:#fff;
+
+    transition:.35s;
+
+}
+
+/* Active Animation */
+
+.menu-toggle.active span:nth-child(1){
+
+    transform:
+
+        rotate(45deg)
+
+        translateY(9px);
+
+}
+
+.menu-toggle.active span:nth-child(2){
+
+    opacity:0;
+
+}
+
+.menu-toggle.active span:nth-child(3){
+
+    transform:
+
+        rotate(-45deg)
+
+        translateY(-9px);
+
+}
+
+/* ===============================
+   MOBILE MENU
+================================ */
+
+.mobile-menu{
+
+    position:fixed;
+
+    top:0;
+
+    right:-100%;
+
+    width:330px;
+
+    max-width:100%;
+
+    height:100vh;
+
+    background:#07111F;
+
+    z-index:9999;
+
+    transition:.4s;
+
+    padding:28px;
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+.mobile-menu.active{
+
+    right:0;
+
+}
+
+.mobile-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:40px;
+
+}
+
+.mobile-logo{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+}
+
+.mobile-logo img{
+
+    width:42px;
+
+}
+
+.mobile-logo h3{
+
+    color:#fff;
+
+}
+
+.mobile-logo span{
+
+    color:var(--primary);
+
+    font-size:.8rem;
+
+}
+
+.close-menu{
+
+    width:44px;
+
+    height:44px;
+
+    border-radius:12px;
+
+    background:rgba(255,255,255,.05);
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+}
+
+.close-menu i{
+
+    color:#fff;
+
+    font-size:1.2rem;
+
+}
+
+/* ===============================
+   MOBILE LINKS
+================================ */
+
+.mobile-menu ul{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:10px;
+
+}
+
+.mobile-menu li a{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:14px;
+
+    padding:16px 18px;
+
+    border-radius:14px;
+
+    transition:.3s;
+
+}
+
+.mobile-menu li a:hover{
+
+    background:rgba(0,229,255,.08);
+
+    color:var(--primary);
+
+}
+
+.mobile-bottom{
+
+    margin-top:auto;
+
+}
+
+/* ===============================
+   BACKDROP
+================================ */
+
+.menu-backdrop{
+
+    position:fixed;
+
+    inset:0;
+
+    background:rgba(0,0,0,.55);
+
+    opacity:0;
+
+    visibility:hidden;
+
+    transition:.35s;
+
+    z-index:9998;
+
+}
+
+.menu-backdrop.active{
+
+    opacity:1;
+
+    visibility:visible;
+
+}
+
+/* ===============================
+   RESPONSIVE
+================================ */
+
+@media(max-width:992px){
+
+    .nav-links{
+
+        display:none;
+
+    }
+
+    .menu-toggle{
+
+        display:flex;
+
+    }
+
+}
+
+@media(max-width:576px){
+
+    .logo-text{
+
+        display:none;
+
+    }
+
+    .navbar{
+
+        height:74px;
+
+    }
+
+    .mobile-menu{
+
+        width:100%;
+
+    }
+
+    .nav-right .primary-btn{
+
+        display:none;
+
+    }
+
+}

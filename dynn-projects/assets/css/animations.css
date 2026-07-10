@@ -1,0 +1,302 @@
+/* ==========================================================
+   DYNN PROJECTS
+   animations.css
+   Global Animation Library
+========================================================== */
+
+/* ==========================================
+   KEYFRAMES
+========================================== */
+
+@keyframes fadeUp {
+
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+@keyframes fadeLeft {
+
+    from {
+        opacity: 0;
+        transform: translateX(-50px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+
+}
+
+@keyframes fadeRight {
+
+    from {
+        opacity: 0;
+        transform: translateX(50px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+
+}
+
+@keyframes zoomIn {
+
+    from {
+        opacity: 0;
+        transform: scale(.85);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+
+}
+
+@keyframes float {
+
+    0% {
+        transform: translateY(0px);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+
+    100% {
+        transform: translateY(0px);
+    }
+
+}
+
+@keyframes pulseGlow {
+
+    0% {
+
+        box-shadow:
+            0 0 10px rgba(0,229,255,.20);
+
+    }
+
+    50% {
+
+        box-shadow:
+            0 0 30px rgba(0,229,255,.50);
+
+    }
+
+    100% {
+
+        box-shadow:
+            0 0 10px rgba(0,229,255,.20);
+
+    }
+
+}
+
+@keyframes shimmer {
+
+    0% {
+
+        background-position: -200% 0;
+
+    }
+
+    100% {
+
+        background-position: 200% 0;
+
+    }
+
+}
+
+@keyframes rotate360 {
+
+    from {
+
+        transform: rotate(0deg);
+
+    }
+
+    to {
+
+        transform: rotate(360deg);
+
+    }
+
+}
+
+@keyframes blink {
+
+    0%,50% {
+
+        opacity:1;
+
+    }
+
+    51%,100% {
+
+        opacity:0;
+
+    }
+
+}
+
+/* ==========================================
+   ANIMATION HELPERS
+========================================== */
+
+.fade-up {
+
+    animation: fadeUp .8s ease both;
+
+}
+
+.fade-left {
+
+    animation: fadeLeft .8s ease both;
+
+}
+
+.fade-right {
+
+    animation: fadeRight .8s ease both;
+
+}
+
+.zoom-in {
+
+    animation: zoomIn .6s ease both;
+
+}
+
+.float {
+
+    animation: float 4s ease-in-out infinite;
+
+}
+
+.glow {
+
+    animation: pulseGlow 2.5s infinite;
+
+}
+
+.rotate {
+
+    animation: rotate360 10s linear infinite;
+
+}
+
+/* ==========================================
+   HOVER EFFECTS
+========================================== */
+
+.hover-lift {
+
+    transition: .35s ease;
+
+}
+
+.hover-lift:hover {
+
+    transform: translateY(-8px);
+
+}
+
+.hover-scale {
+
+    transition: .35s ease;
+
+}
+
+.hover-scale:hover {
+
+    transform: scale(1.05);
+
+}
+
+.hover-glow {
+
+    transition: .35s ease;
+
+}
+
+.hover-glow:hover {
+
+    box-shadow:
+        0 20px 45px rgba(0,229,255,.18);
+
+}
+
+/* ==========================================
+   SHIMMER
+========================================== */
+
+.shimmer {
+
+    background:
+
+        linear-gradient(
+            90deg,
+            transparent,
+            rgba(255,255,255,.18),
+            transparent
+        );
+
+    background-size:200% 100%;
+
+    animation:shimmer 2.5s infinite;
+
+}
+
+/* ==========================================
+   TYPING CURSOR
+========================================== */
+
+.cursor {
+
+    display:inline-block;
+
+    width:2px;
+
+    height:1em;
+
+    background:var(--primary);
+
+    animation:blink .8s infinite;
+
+}
+
+/* ==========================================
+   REDUCED MOTION
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+
+        animation-duration: .01ms !important;
+
+        animation-iteration-count: 1 !important;
+
+        transition-duration: .01ms !important;
+
+        scroll-behavior: auto !important;
+
+    }
+
+}

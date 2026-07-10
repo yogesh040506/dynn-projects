@@ -1,0 +1,253 @@
+/* ==========================================================
+   DYNN PROJECTS
+   footer.css
+   Part 2
+========================================================== */
+
+/* ==========================================
+   SOCIAL ICONS
+========================================== */
+
+.footer-social{
+
+    display:flex;
+
+    gap:16px;
+
+    margin-top:28px;
+
+}
+
+.footer-social a{
+
+    width:48px;
+
+    height:48px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    border-radius:16px;
+
+    background:rgba(255,255,255,.05);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    color:var(--text);
+
+    transition:all .35s ease;
+
+}
+
+.footer-social a:hover{
+
+    background:var(--gradient-primary);
+
+    color:#fff;
+
+    transform:translateY(-6px);
+
+    box-shadow:
+
+        0 18px 35px rgba(0,229,255,.25);
+
+}
+
+/* ==========================================
+   CTA BUTTON
+========================================== */
+
+.footer-column .primary-btn{
+
+    margin-top:25px;
+
+    width:100%;
+
+}
+
+/* ==========================================
+   FOOTER DIVIDER
+========================================== */
+
+.footer-bottom{
+
+    padding-top:28px;
+
+    border-top:1px solid rgba(255,255,255,.08);
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    gap:25px;
+
+}
+
+.footer-bottom p{
+
+    color:var(--text-muted);
+
+}
+
+/* ==========================================
+   FOOTER NAV
+========================================== */
+
+.footer-links{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:24px;
+
+    flex-wrap:wrap;
+
+}
+
+.footer-links a{
+
+    color:var(--text-muted);
+
+    transition:.3s;
+
+    position:relative;
+
+}
+
+.footer-links a::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    bottom:-6px;
+
+    width:0;
+
+    height:2px;
+
+    border-radius:50px;
+
+    background:var(--primary);
+
+    transition:.3s;
+
+}
+
+.footer-links a:hover{
+
+    color:var(--primary);
+
+}
+
+.footer-links a:hover::after{
+
+    width:100%;
+
+}
+
+/* ==========================================
+   GLOW DECORATION
+========================================== */
+
+.footer::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:420px;
+
+    height:420px;
+
+    right:-180px;
+
+    bottom:-180px;
+
+    border-radius:50%;
+
+    background:
+
+        radial-gradient(circle,
+
+        rgba(0,229,255,.10),
+
+        transparent 70%);
+
+    filter:blur(30px);
+
+    pointer-events:none;
+
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media(max-width:1100px){
+
+    .footer-grid{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .footer{
+
+        padding:70px 0 25px;
+
+    }
+
+    .footer-grid{
+
+        grid-template-columns:1fr;
+
+        gap:40px;
+
+    }
+
+    .footer-bottom{
+
+        flex-direction:column;
+
+        text-align:center;
+
+    }
+
+    .footer-links{
+
+        justify-content:center;
+
+    }
+
+}
+
+@media(max-width:480px){
+
+    .footer-social{
+
+        justify-content:center;
+
+        flex-wrap:wrap;
+
+    }
+
+    .footer-links{
+
+        gap:16px;
+
+    }
+
+}

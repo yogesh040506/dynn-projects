@@ -1,0 +1,863 @@
+/* ==========================================================
+   DYNN PROJECTS
+   hero.css
+   Part 1
+========================================================== */
+
+/* ==========================================
+   HERO SECTION
+========================================== */
+
+.hero{
+
+    position:relative;
+
+    min-height:100vh;
+
+    display:flex;
+
+    align-items:center;
+
+    overflow:hidden;
+
+    padding-top:140px;
+
+    padding-bottom:80px;
+
+}
+
+/* ==========================================
+   HERO CONTAINER
+========================================== */
+
+.hero-container{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:80px;
+
+    align-items:center;
+
+}
+
+/* ==========================================
+   LEFT CONTENT
+========================================== */
+
+.hero-content{
+
+    position:relative;
+
+    z-index:5;
+
+}
+
+/* ==========================================
+   HERO BADGE
+========================================== */
+
+.hero-badge{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    padding:12px 22px;
+
+    border-radius:999px;
+
+    background:rgba(0,229,255,.08);
+
+    border:1px solid rgba(0,229,255,.18);
+
+    color:var(--primary);
+
+    font-weight:600;
+
+    margin-bottom:28px;
+
+    backdrop-filter:blur(15px);
+
+}
+
+/* ==========================================
+   HERO TITLE
+========================================== */
+
+.hero-content h1{
+
+    font-size:clamp(3rem,6vw,5.2rem);
+
+    line-height:1.1;
+
+    margin-bottom:28px;
+
+    font-weight:800;
+
+}
+
+.hero-content h1 .gradient-text{
+
+    display:inline-block;
+
+}
+
+/* ==========================================
+   HERO DESCRIPTION
+========================================== */
+
+.hero-content p{
+
+    font-size:1.1rem;
+
+    color:var(--text-light);
+
+    max-width:650px;
+
+    line-height:1.9;
+
+    margin-bottom:40px;
+
+}
+
+/* ==========================================
+   HERO BUTTONS
+========================================== */
+
+.hero-buttons{
+
+    display:flex;
+
+    gap:18px;
+
+    flex-wrap:wrap;
+
+    margin-bottom:45px;
+
+}
+
+.hero-buttons .primary-btn{
+
+    min-width:210px;
+
+}
+
+.hero-buttons .secondary-btn{
+
+    min-width:210px;
+
+}
+
+/* ==========================================
+   HERO FEATURES
+========================================== */
+
+.hero-features{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:18px;
+
+}
+
+.hero-features div{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    padding:14px 18px;
+
+    border-radius:18px;
+
+    background:rgba(255,255,255,.04);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    backdrop-filter:blur(15px);
+
+    transition:var(--transition);
+
+}
+
+.hero-features div:hover{
+
+    transform:translateY(-5px);
+
+    border-color:rgba(0,229,255,.25);
+
+    box-shadow:0 12px 30px rgba(0,229,255,.12);
+
+}
+
+.hero-features i{
+
+    color:var(--success);
+
+    font-size:1rem;
+
+}
+
+/* ==========================================
+   HERO VISUAL
+========================================== */
+
+.hero-visual{
+
+    position:relative;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    min-height:650px;
+
+}
+
+/* ==========================================
+   MAIN CARD
+========================================== */
+
+.main-card{
+
+    width:100%;
+
+    max-width:470px;
+
+    background:rgba(255,255,255,.05);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    backdrop-filter:blur(20px);
+
+    border-radius:28px;
+
+    overflow:hidden;
+
+    box-shadow:
+
+        0 25px 60px rgba(0,0,0,.35);
+
+}
+
+/* ==========================================
+   CARD HEADER
+========================================== */
+
+.card-header{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    padding:18px 24px;
+
+    border-bottom:1px solid rgba(255,255,255,.05);
+
+}
+
+.dot{
+
+    width:12px;
+
+    height:12px;
+
+    border-radius:50%;
+
+}
+
+.red{
+
+    background:#ff5f57;
+
+}
+
+.yellow{
+
+    background:#ffbd2e;
+
+}
+
+.green{
+
+    background:#28c840;
+
+}
+
+/* ==========================================
+   CARD BODY
+========================================== */
+
+.card-body{
+
+    padding:28px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:18px;
+
+}
+
+/* ==========================================
+   TECH ITEMS
+========================================== */
+
+.tech-item{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:18px;
+
+    padding:16px 20px;
+
+    border-radius:18px;
+
+    background:rgba(255,255,255,.03);
+
+    transition:var(--transition);
+
+}
+
+.tech-item:hover{
+
+    transform:translateX(8px);
+
+    background:rgba(0,229,255,.08);
+
+}
+
+.tech-item i{
+
+    color:var(--primary);
+
+    font-size:1.2rem;
+
+    width:26px;
+
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media(max-width:1100px){
+
+    .hero-container{
+
+        grid-template-columns:1fr;
+
+        text-align:center;
+
+    }
+
+    .hero-content{
+
+        order:2;
+
+    }
+
+    .hero-visual{
+
+        order:1;
+
+        min-height:auto;
+
+        margin-bottom:40px;
+
+    }
+
+    .hero-buttons{
+
+        justify-content:center;
+
+    }
+
+    .hero-features{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .hero{
+
+        padding-top:120px;
+
+    }
+
+    .hero-content h1{
+
+        font-size:2.7rem;
+
+    }
+
+    .hero-content p{
+
+        font-size:1rem;
+
+    }
+
+    .hero-buttons{
+
+        flex-direction:column;
+
+    }
+
+    .hero-buttons .primary-btn,
+
+    .hero-buttons .secondary-btn{
+
+        width:100%;
+
+    }
+
+}
+/* ==========================================================
+   DYNN PROJECTS
+   hero.css
+   Part 2
+   Floating Cards • Statistics • Hero Footer
+========================================================== */
+
+/* ==========================================
+   FLOATING CARDS
+========================================== */
+
+.floating-card{
+
+    position:absolute;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    padding:14px 18px;
+
+    background:rgba(255,255,255,.06);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    backdrop-filter:blur(20px);
+
+    -webkit-backdrop-filter:blur(20px);
+
+    border-radius:18px;
+
+    box-shadow:
+
+        0 20px 40px rgba(0,0,0,.30);
+
+    animation:floating 4s ease-in-out infinite;
+
+    transition:.35s;
+
+}
+
+.floating-card:hover{
+
+    transform:translateY(-8px) scale(1.05);
+
+    border-color:var(--primary);
+
+    box-shadow:
+
+        0 20px 40px rgba(0,229,255,.20);
+
+}
+
+.floating-card i{
+
+    color:var(--primary);
+
+    font-size:1.3rem;
+
+}
+
+.floating-card h4{
+
+    font-size:.95rem;
+
+    color:var(--text);
+
+}
+
+/* Individual Positions */
+
+.card-one{
+
+    top:20px;
+
+    left:-60px;
+
+    animation-delay:0s;
+
+}
+
+.card-two{
+
+    top:120px;
+
+    right:-70px;
+
+    animation-delay:1s;
+
+}
+
+.card-three{
+
+    bottom:120px;
+
+    left:-80px;
+
+    animation-delay:2s;
+
+}
+
+.card-four{
+
+    bottom:20px;
+
+    right:-40px;
+
+    animation-delay:3s;
+
+}
+
+/* ==========================================
+   HERO STATS
+========================================== */
+
+.hero-stats{
+
+    padding:50px 0 80px;
+
+}
+
+.stats-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:25px;
+
+}
+
+.stat-card{
+
+    background:rgba(255,255,255,.05);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    border-radius:24px;
+
+    padding:35px 25px;
+
+    text-align:center;
+
+    transition:.35s;
+
+    backdrop-filter:blur(18px);
+
+}
+
+.stat-card:hover{
+
+    transform:translateY(-10px);
+
+    border-color:rgba(0,229,255,.25);
+
+    box-shadow:
+
+        0 20px 45px rgba(0,229,255,.15);
+
+}
+
+.stat-card i{
+
+    font-size:2rem;
+
+    color:var(--primary);
+
+    margin-bottom:20px;
+
+}
+
+.stat-card h2{
+
+    font-size:2.4rem;
+
+    margin-bottom:8px;
+
+}
+
+.stat-card p{
+
+    color:var(--text-muted);
+
+}
+
+/* ==========================================
+   TECHNOLOGY MARQUEE
+========================================== */
+
+.trusted-section{
+
+    padding:60px 0;
+
+}
+
+.trusted-title{
+
+    text-align:center;
+
+    margin-bottom:30px;
+
+}
+
+.tech-marquee{
+
+    overflow:hidden;
+
+    position:relative;
+
+}
+
+.tech-track{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:50px;
+
+    width:max-content;
+
+    animation:marquee 30s linear infinite;
+
+}
+
+.tech-track span{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    padding:14px 20px;
+
+    border-radius:999px;
+
+    background:rgba(255,255,255,.05);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    white-space:nowrap;
+
+}
+
+.tech-track i{
+
+    color:var(--primary);
+
+    font-size:1.2rem;
+
+}
+
+/* ==========================================
+   HERO FOOTER
+========================================== */
+
+.hero-footer{
+
+    padding:80px 0;
+
+}
+
+.hero-footer-card{
+
+    text-align:center;
+
+    padding:60px;
+
+    border-radius:30px;
+
+    background:rgba(255,255,255,.05);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    backdrop-filter:blur(20px);
+
+}
+
+.hero-footer-card h2{
+
+    font-size:clamp(2rem,5vw,3rem);
+
+    margin-bottom:20px;
+
+}
+
+.hero-footer-card p{
+
+    max-width:700px;
+
+    margin:0 auto 35px;
+
+}
+
+/* ==========================================
+   SCROLL INDICATOR
+========================================== */
+
+.scroll-indicator{
+
+    display:flex;
+
+    justify-content:center;
+
+    padding-bottom:40px;
+
+}
+
+.scroll-indicator a{
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    gap:10px;
+
+    color:var(--text-muted);
+
+    transition:.3s;
+
+}
+
+.scroll-indicator a:hover{
+
+    color:var(--primary);
+
+}
+
+.scroll-indicator i{
+
+    animation:bounce 1.6s infinite;
+
+}
+
+/* ==========================================
+   ANIMATIONS
+========================================== */
+
+@keyframes marquee{
+
+    from{
+
+        transform:translateX(0);
+
+    }
+
+    to{
+
+        transform:translateX(-50%);
+
+    }
+
+}
+
+@keyframes bounce{
+
+    0%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(8px);
+
+    }
+
+    100%{
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media(max-width:992px){
+
+    .stats-grid{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+    .floating-card{
+
+        display:none;
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .stats-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .hero-footer-card{
+
+        padding:35px 20px;
+
+    }
+
+    .tech-track{
+
+        gap:20px;
+
+    }
+
+    .tech-track span{
+
+        padding:10px 14px;
+
+        font-size:.9rem;
+
+    }
+
+}

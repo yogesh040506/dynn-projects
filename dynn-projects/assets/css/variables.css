@@ -1,0 +1,257 @@
+/* =========================================================
+   DYNN PROJECTS
+   variables.css
+   Design System
+========================================================= */
+
+:root {
+
+    /* =====================================================
+       COLORS
+    ===================================================== */
+
+    --primary: #00E5FF;
+    --primary-dark: #00BCD4;
+    --primary-light: #67E8F9;
+
+    --secondary: #3B82F6;
+    --secondary-light: #60A5FA;
+
+    --accent: #38BDF8;
+
+    --success: #22C55E;
+    --warning: #F59E0B;
+    --danger: #EF4444;
+
+    --white: #FFFFFF;
+    --black: #000000;
+
+    /* Background */
+
+    --bg: #020617;
+    --bg-secondary: #07111F;
+    --bg-card: #0F172A;
+    --bg-card-hover: #162236;
+
+    /* Text */
+
+    --text: #F8FAFC;
+    --text-light: #CBD5E1;
+    --text-muted: #94A3B8;
+
+    /* Borders */
+
+    --border: rgba(255,255,255,.08);
+    --border-light: rgba(255,255,255,.15);
+
+    /* =====================================================
+       GRADIENTS
+    ===================================================== */
+
+    --gradient-primary:
+        linear-gradient(
+            135deg,
+            #00E5FF,
+            #2563EB
+        );
+
+    --gradient-card:
+        linear-gradient(
+            145deg,
+            rgba(255,255,255,.05),
+            rgba(255,255,255,.02)
+        );
+
+    --gradient-hero:
+        radial-gradient(
+            circle,
+            rgba(0,229,255,.15),
+            transparent 70%
+        );
+
+    /* =====================================================
+       SHADOWS
+    ===================================================== */
+
+    --shadow-sm:
+        0 4px 12px rgba(0,0,0,.20);
+
+    --shadow-md:
+        0 12px 30px rgba(0,0,0,.30);
+
+    --shadow-lg:
+        0 25px 60px rgba(0,0,0,.45);
+
+    --glow:
+
+        0 0 10px rgba(0,229,255,.45),
+
+        0 0 25px rgba(0,229,255,.25);
+
+    --button-glow:
+
+        0 0 20px rgba(0,229,255,.45);
+
+    /* =====================================================
+       GLASS EFFECT
+    ===================================================== */
+
+    --glass-bg:
+        rgba(255,255,255,.04);
+
+    --glass-border:
+        rgba(255,255,255,.08);
+
+    --blur:
+        blur(18px);
+
+    /* =====================================================
+       TYPOGRAPHY
+    ===================================================== */
+
+    --font-heading:
+        "Poppins",
+        sans-serif;
+
+    --font-body:
+        "Inter",
+        sans-serif;
+
+    --fs-xs: .75rem;
+    --fs-sm: .875rem;
+    --fs-md: 1rem;
+    --fs-lg: 1.125rem;
+    --fs-xl: 1.5rem;
+    --fs-2xl: 2rem;
+    --fs-3xl: 2.8rem;
+    --fs-4xl: 4rem;
+
+    /* =====================================================
+       FONT WEIGHTS
+    ===================================================== */
+
+    --fw-light:300;
+    --fw-normal:400;
+    --fw-medium:500;
+    --fw-semibold:600;
+    --fw-bold:700;
+    --fw-black:800;
+
+    /* =====================================================
+       BORDER RADIUS
+    ===================================================== */
+
+    --radius-sm:8px;
+    --radius-md:14px;
+    --radius-lg:20px;
+    --radius-xl:28px;
+    --radius-full:999px;
+
+    /* =====================================================
+       SPACING
+    ===================================================== */
+
+    --space-1:.25rem;
+    --space-2:.5rem;
+    --space-3:.75rem;
+    --space-4:1rem;
+    --space-5:1.25rem;
+    --space-6:1.5rem;
+    --space-8:2rem;
+    --space-10:2.5rem;
+    --space-12:3rem;
+    --space-16:4rem;
+    --space-20:5rem;
+
+    /* =====================================================
+       CONTAINER
+    ===================================================== */
+
+    --container:1280px;
+
+    /* =====================================================
+       NAVBAR
+    ===================================================== */
+
+    --navbar-height:82px;
+
+    /* =====================================================
+       Z INDEX
+    ===================================================== */
+
+    --z-loader:99999;
+    --z-modal:9999;
+    --z-navbar:1000;
+    --z-overlay:999;
+    --z-dropdown:500;
+    --z-normal:1;
+
+    /* =====================================================
+       TRANSITIONS
+    ===================================================== */
+
+    --transition-fast:.2s ease;
+
+    --transition:
+        .35s ease;
+
+    --transition-slow:
+        .55s ease;
+
+}
+
+/* =========================================================
+   DARK THEME DEFAULT
+========================================================= */
+
+body{
+
+    background:var(--bg);
+
+    color:var(--text);
+
+    font-family:var(--font-body);
+
+}
+
+/* =========================================================
+   GLOBAL SELECTION
+========================================================= */
+
+::selection{
+
+    background:var(--primary);
+
+    color:#001018;
+
+}
+
+/* =========================================================
+   SCROLLBAR
+========================================================= */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#08111f;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:var(--primary);
+
+    border-radius:100px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:var(--accent);
+
+}

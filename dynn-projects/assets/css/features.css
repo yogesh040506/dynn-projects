@@ -1,0 +1,265 @@
+/* ==========================================================
+   DYNN PROJECTS
+   features.css
+   Why Choose Us & What You Get
+========================================================== */
+
+/* ==========================================
+   FEATURES SECTION
+========================================== */
+
+.features{
+
+    position:relative;
+
+    padding:120px 0;
+
+    overflow:hidden;
+
+}
+
+/* ==========================================
+   WRAPPER
+========================================== */
+
+.feature-wrapper{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:40px;
+
+    align-items:start;
+
+}
+
+/* ==========================================
+   COLUMN
+========================================== */
+
+.feature-column{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:22px;
+
+}
+
+/* ==========================================
+   TITLE
+========================================== */
+
+.feature-title{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    margin-bottom:18px;
+
+}
+
+.feature-title i{
+
+    width:60px;
+
+    height:60px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    border-radius:18px;
+
+    background:rgba(0,229,255,.08);
+
+    border:1px solid rgba(0,229,255,.15);
+
+    color:var(--primary);
+
+    font-size:1.5rem;
+
+}
+
+.feature-title h3{
+
+    font-size:1.8rem;
+
+}
+
+/* ==========================================
+   FEATURE CARD
+========================================== */
+
+.feature-card{
+
+    display:flex;
+
+    align-items:flex-start;
+
+    gap:18px;
+
+    padding:28px;
+
+    border-radius:22px;
+
+    background:rgba(255,255,255,.04);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    backdrop-filter:blur(20px);
+
+    transition:.35s;
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.feature-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    top:0;
+
+    width:4px;
+
+    height:100%;
+
+    background:var(--gradient-primary);
+
+    transform:scaleY(0);
+
+    transform-origin:top;
+
+    transition:.35s;
+
+}
+
+.feature-card:hover{
+
+    transform:translateY(-8px);
+
+    border-color:rgba(0,229,255,.20);
+
+    box-shadow:
+
+        0 20px 45px rgba(0,229,255,.10);
+
+}
+
+.feature-card:hover::before{
+
+    transform:scaleY(1);
+
+}
+
+/* ==========================================
+   ICON
+========================================== */
+
+.feature-card i{
+
+    width:58px;
+
+    height:58px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    border-radius:16px;
+
+    background:rgba(0,229,255,.08);
+
+    color:var(--primary);
+
+    font-size:1.4rem;
+
+    flex-shrink:0;
+
+    transition:.35s;
+
+}
+
+.feature-card:hover i{
+
+    background:var(--gradient-primary);
+
+    color:#fff;
+
+    transform:rotate(-8deg);
+
+}
+
+/* ==========================================
+   CONTENT
+========================================== */
+
+.feature-card h4{
+
+    margin-bottom:10px;
+
+    font-size:1.2rem;
+
+}
+
+.feature-card p{
+
+    color:var(--text-muted);
+
+    line-height:1.8;
+
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media(max-width:992px){
+
+    .feature-wrapper{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+
+@media(max-width:576px){
+
+    .features{
+
+        padding:90px 0;
+
+    }
+
+    .feature-card{
+
+        flex-direction:column;
+
+    }
+
+    .feature-title{
+
+        justify-content:center;
+
+        text-align:center;
+
+    }
+
+}
